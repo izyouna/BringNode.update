@@ -6,6 +6,49 @@
         <description>Most recent updates for BringNode.</description>
         <language>en</language>
         <item>
+            <title>1.0.0-beta.23</title>
+            <pubDate>Fri, 04 Dec 2026 20:40:13 +0700</pubDate>
+            <sparkle:version>23</sparkle:version>
+            <sparkle:shortVersionString>1.0.0-beta.23</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<meta charset="utf-8">
+<style>
+  :root { color-scheme: light dark; }
+  body { font: 14px -apple-system, BlinkMacSystemFont, sans-serif; line-height: 1.6; padding: 12px 18px; }
+  h1 { font-size: 22px; line-height: 1.3; }
+  h2 { font-size: 16px; margin-top: 24px; }
+  li { margin-bottom: 8px; }
+</style>
+<h1>BringNode Beta 23</h1>
+<h2>New features</h2>
+<ul>
+  <li>แท็บ Home และโหมดแก้ไขบนเกาะ: จัดวาง widget ได้สูงสุด 4 ช่อง (รวม Media เป็น 1 ช่อง ย้ายหรือเอาออกได้) พร้อมลากจัดลำดับ ปรับขนาด และเพิ่ม/ลบได้ตรงบนเกาะ<br>Home tab &amp; inline editor: arrange up to 4 widgets in a row (including Media as a movable slot) with drag reorder, resize, and add/remove right in the island.</li>
+  <li>Apps ใหม่ครบชุดแบบกริด 6 คอลัมน์: เพิ่ม System Stats (7 ค่าเครื่อง, Superstats, Menu Bar และแจ้งเตือนบนเกาะ), AI Usage, Notes, Obsidian, Dictation, Mail, WhatsApp (ทดลอง), Markets และ Quick Actions<br>Expanded 6-column Apps grid: added System Stats (7 metrics, Superstats, menu bar readout &amp; notch alerts), AI Usage, Notes, Obsidian, Dictation, Mail, WhatsApp (experimental), Markets, and Quick Actions.</li>
+  <li>AI Chat, AI Agents และ Integrations: โฉมใหม่ AI Chat บนเกาะพร้อมดู diff และใช้ผ่าน CLI ที่ลงชื่อเข้าใช้; ติดตามหลาย session บน pill เดียว, ตอบคำขออนุมัติ/คำถามจากเกาะ และตัวติดตั้ง hook หลายเครื่องมือ<br>AI Chat, Agents &amp; Integrations: redesigned Chat with diff viewer and signed-in CLI support; multi-session tracking with pop-out pills, island approvals/questions, and hook installers.</li>
+  <li>Flow Dictation, Call Notes, OK BringNode และ Screen Capture: พิมพ์ด้วยเสียง (Apple Speech / Parakeet ออฟไลน์), บันทึกสรุปสายเรียกเข้า, ผู้ช่วยสั่งงานด้วยเสียง และคีย์ลัดจับภาพหน้าจอ (⌃⌥S / ⌃⌥P)<br>Flow Dictation, Call Notes, OK BringNode &amp; Screen Capture: Apple Speech/offline Parakeet dictation, call notes, voice assistant, and quick screen capture shortcuts (⌃⌥S / ⌃⌥P).</li>
+  <li>Drop Shelf โฉมใหม่: การ์ดซ้อนพร้อมปุ่ม AirDrop/Share และโหมด Select สำหรับจัดการหลายไฟล์พร้อมกัน<br>Redesigned Drop Shelf: card-stack tray with AirDrop/Share and multi-file Select mode.</li>
+  <li>อัปเดตในแอปและการ์ดแจ้งอัปเดต: หน้า Settings › About แบบใหม่แสดงสรุปอัปเดตและความคืบหน้าการติดตั้ง พร้อมการ์ดแจ้งอัปเดตบนเกาะที่เช็กทุก 1 ชั่วโมง<br>In-app updates &amp; About page: new Settings › About with release cards and install progress, plus an hourly island update card.</li>
+  <li>เนื้อเพลงแบบคำต่อคำและชื่อเพลงบนเกาะ: รองรับเนื้อเพลงแบบ word-by-word และแถบชื่อเพลงเลื่อนอัตโนมัติเมื่อเปลี่ยนเพลง<br>Word-by-word lyrics &amp; compact track reveal: synced lyrics effects and scrolling song titles on track change.</li>
+</ul>
+<h2>Bug fixes</h2>
+<ul>
+  <li>แก้ปุ่มเสียงและความสว่างให้จับคีย์ฮาร์ดแวร์ได้แม่นยำขึ้นและซ่อน macOS OSD ได้ถูกต้อง<br>Fixed volume and brightness key decoding so the system OSD stays hidden reliably.</li>
+  <li>แก้ปัญหา browser bridge ต่อซ้ำถี่ผิดปกติ และโหลดคีย์จาก Keychain เฉพาะเมื่อใช้งานจริง<br>Fixed browser bridge reconnect storms and deferred Keychain reads until needed.</li>
+  <li>แก้ขอบล่าง Home widget ชนขอบเกาะ, เนื้อเพลงถูกตัด, คงคีย์ลัด Cmd+Arrow ตอนพิมพ์ และใช้ Sound Set กับเสียงเปิด/ปิดเกาะ<br>Fixed Home widget bottom clearance, lyrics clipping, Cmd+Arrow text navigation, and Sound Set playback for island sounds.</li>
+  <li>ปรับปรุงการตรวจใบรับรอง self-signed แบบปักหมุดในตัวติดตั้ง<br>Pinned self-signed certificate verification in the installer script.</li>
+</ul>
+<h2>Refinements</h2>
+<ul>
+  <li>ลดการใช้ CPU, GPU และ RAM ด้วยการย้าย visualizer และสัตว์เลี้ยงไป CALayer, แยก Mascot host และล้างแคชเมื่อเครื่องพัก<br>Lower CPU, GPU &amp; RAM usage by moving the visualizer and pet to CALayer, isolating mascot rendering, and purging caches on sleep.</li>
+  <li>ปรับโฉมหน้าต่าง Settings แบบ Liquid Glass พร้อมแถบเลื่อน, ไอคอน Apps สไตล์ macOS และรูปทรง Mascot 3D ตามสถานะเหตุการณ์<br>Refreshed Liquid Glass Settings with a draggable scrollbar, macOS-style Apps icons, and 3D felt Mascot shapes per event.</li>
+  <li>Pomodoro &amp; Battery โฉมใหม่: แถบตั้งเวลาแบบเลื่อนได้พร้อม stopwatch/เสียงบรรยากาศ และวงแหวนแบตเตอรี่สไตล์ macOS<br>Redesigned Pomodoro timer with scrubbable tape and ambient sound, plus macOS-style circular Battery rings.</li>
+</ul>
+<p>ขอบคุณผู้ใช้ทุกคนที่ทดลองใช้ BringNode และส่งความคิดเห็นครับ<br>Thank you for trying BringNode and sharing your feedback.</p>
+]]></description>
+            <enclosure url="https://github.com/izyouna/BringNode.update/raw/main/BringNode-1.0.0-beta.23.zip" length="41922637" type="application/octet-stream" sparkle:edSignature="/00qaKvMOILmh3VhQE9kir567jMB1arMw2GyjFqnNf36W3i7gJqbb4k57sPfCVMVE7ZO1NlbgUrKG1TSQt1ZAw=="/>
+        </item>
+        <item>
             <title>1.0.0-beta.22</title>
             <pubDate>Fri, 20 Nov 2026 01:30:06 +0700</pubDate>
             <sparkle:version>22</sparkle:version>
@@ -135,30 +178,6 @@
 <p>ขอบคุณผู้ใช้ทุกคนที่ทดลองใช้ BringNode และส่งความคิดเห็นครับ<br>Thank you for trying BringNode and sharing your feedback.</p>
 ]]></description>
             <enclosure url="https://github.com/izyouna/Potch.update/raw/main/Potch-1.0.0-beta.17.zip" length="13222751" type="application/octet-stream" sparkle:edSignature="wd6QOVbKGX5K0pl/TgPyzPBEUKddJxGIgPoU7I9UnoFP38w0ROYIDlFLEvJ/AdUHOJa9iuVHzCAaEI/2mQ3yDA=="/>
-        </item>
-        <item>
-            <title>1.0.0-beta.16</title>
-            <pubDate>Sat, 17 Oct 2026 20:23:24 +0700</pubDate>
-            <sparkle:version>16</sparkle:version>
-            <sparkle:shortVersionString>1.0.0-beta.16</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<meta charset="utf-8">
-<style>
-  :root { color-scheme: light dark; }
-  body { font: 14px -apple-system, BlinkMacSystemFont, sans-serif; line-height: 1.6; padding: 12px 18px; }
-  h1 { font-size: 22px; line-height: 1.3; }
-  h2 { font-size: 16px; margin-top: 24px; }
-  li { margin-bottom: 8px; }
-</style>
-<h1>BringNode Beta 16</h1>
-<ul>
-  <li>ปรับไอคอนแอปให้เต็มกรอบ และให้ทุกความละเอียดใช้รูปแบบเดียวกัน<br>Updated the app icon to fill its canvas consistently at every resolution.</li>
-  <li>ทำให้ไฟล์ไอคอนของ macOS และไอคอนที่แอปโหลดใช้ตรงกัน<br>Unified the macOS icon and the icon loaded by the app.</li>
-</ul>
-<p>ขอบคุณผู้ใช้ทุกคนที่ทดลองใช้ BringNode และส่งความคิดเห็นครับ<br>Thank you for trying BringNode and sharing your feedback.</p>
-]]></description>
-            <enclosure url="https://github.com/izyouna/Potch.update/raw/main/Potch-1.0.0-beta.16.zip" length="13226165" type="application/octet-stream" sparkle:edSignature="ob/s7shjiVTCj6z/SDpDk9JNs7X35KiIzHLC1qAm2GQ1Z1iLNjfxJ7NxybSfbPA3I945MMpuO2G2FnqDb+P5BQ=="/>
         </item>
     </channel>
 </rss>
