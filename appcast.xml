@@ -6,6 +6,40 @@
         <description>Most recent updates for BringNode.</description>
         <language>en</language>
         <item>
+            <title>1.0.0-beta.23.2</title>
+            <pubDate>Sun, 06 Dec 2026 03:06:10 +0700</pubDate>
+            <sparkle:version>23.2</sparkle:version>
+            <sparkle:shortVersionString>1.0.0-beta.23.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<meta charset="utf-8">
+<style>
+  :root { color-scheme: light dark; }
+  body { font: 14px -apple-system, BlinkMacSystemFont, sans-serif; line-height: 1.6; padding: 12px 18px; }
+  h1 { font-size: 22px; line-height: 1.3; }
+  h2 { font-size: 16px; margin-top: 24px; }
+  li { margin-bottom: 8px; }
+</style>
+<h1>BringNode Beta 23.2</h1>
+<h2>New features</h2>
+<ul>
+  <li>อัปเดตอัตโนมัติเบื้องหลังเมื่อเครื่องว่าง: ดาวน์โหลดและติดตั้งอัปเดตรุ่นใหม่ให้อัตโนมัติเมื่อไม่ได้ใช้งาน โดยไม่ขัดจังหวะการทำงาน<br>Background auto-install when idle: automatically installs new releases while your Mac is idle without interrupting active work.</li>
+</ul>
+<h2>Bug fixes</h2>
+<ul>
+  <li>แสดงการ์ดอัปเดตบนเกาะทันทีที่พบอัปเดตใหม่ แม้เปิดหน้า Settings › About ค้างไว้<br>Always present the island update card when a new release is found, even while Settings › About is open.</li>
+  <li>แก้หน้าต่าง Settings เลื่อนหรือโดนตัดขอบเมื่อเปิด–ปิดแถบ Lock Screen inspector<br>Fixed Settings window shifting and clipping when toggling the Lock Screen inspector.</li>
+  <li>ให้แถบสัตว์เลี้ยงขอบจอล่างคลิกทะลุไปยังแอปด้านหลังได้ ยกเว้นบริเวณตัวสัตว์เลี้ยง<br>Made the bottom-of-screen pet strip click-through except directly over pet sprites.</li>
+</ul>
+<h2>Refinements</h2>
+<ul>
+  <li>ปรับค่าเริ่มต้นหน้า Home ให้สะอาดขึ้นโดยเอาคอลัมน์ปุ่ม Media ออก และตั้งปุ่มซ้าย/ขวาของ Media เริ่มต้นเป็น Like และ Sound<br>Streamlined default Home layout by removing default Media action buttons and setting default Media side controls to Like and Sound.</li>
+</ul>
+<p>ขอบคุณผู้ใช้ทุกคนที่ทดลองใช้ BringNode และส่งความคิดเห็นครับ<br>Thank you for trying BringNode and sharing your feedback.</p>
+]]></description>
+            <enclosure url="https://github.com/izyouna/BringNode.update/raw/main/BringNode-1.0.0-beta.23.2.zip" length="41398702" type="application/octet-stream" sparkle:edSignature="fopD1J7g9IeFsNRE9k6a1W5QwA98RLTWTyO0iYvjAX4R6sRengjGavz2e35XY03Q5AkPoxHSfeN4/yyLoLLoCQ=="/>
+        </item>
+        <item>
             <title>1.0.0-beta.23.1</title>
             <pubDate>Sat, 05 Dec 2026 22:30:46 +0700</pubDate>
             <sparkle:version>23.1</sparkle:version>
@@ -167,32 +201,6 @@
 <p>ขอบคุณผู้ใช้ทุกคนที่ทดลองใช้ BringNode และส่งความคิดเห็นครับ<br>Thank you for trying BringNode and sharing your feedback.</p>
 ]]></description>
             <enclosure url="https://github.com/izyouna/BringNode.update/raw/main/BringNode-1.0.0-beta.20.zip" length="20505757" type="application/octet-stream" sparkle:edSignature="v15Dfo3xCOT/ZZ/sB6VpvqhHU9nXjwwvmq+9Xm4Ghlo6iOiCb+e5D0r0jlc77wk/nPr2TEW22FxwxW8PdLQnCw=="/>
-        </item>
-        <item>
-            <title>1.0.0-beta.18</title>
-            <pubDate>Thu, 05 Nov 2026 23:50:58 +0700</pubDate>
-            <sparkle:version>18</sparkle:version>
-            <sparkle:shortVersionString>1.0.0-beta.18</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<meta charset="utf-8">
-<style>
-  :root { color-scheme: light dark; }
-  body { font: 14px -apple-system, BlinkMacSystemFont, sans-serif; line-height: 1.6; padding: 12px 18px; }
-  h1 { font-size: 22px; line-height: 1.3; }
-  h2 { font-size: 16px; margin-top: 24px; }
-  li { margin-bottom: 8px; }
-</style>
-<h1>BringNode Beta 18</h1>
-<ul>
-  <li>เปลี่ยนชื่อแอปเป็น BringNode<br>Renamed the app to BringNode.</li>
-  <li>เพิ่ม 14 ภาษา และตัวเลือกให้ใช้ภาษาตามระบบ<br>Added 14 languages and a System language option.</li>
-  <li>แสดงการอัปเดตใหม่เป็นการ์ดบนไอส์แลนด์<br>Available updates now appear as an island card.</li>
-  <li>นำเสียงและมาสคอตเดิมออก<br>Removed the old sounds and mascot.</li>
-</ul>
-<p>ขอบคุณผู้ใช้ทุกคนที่ทดลองใช้ BringNode และส่งความคิดเห็นครับ<br>Thank you for trying BringNode and sharing your feedback.</p>
-]]></description>
-            <enclosure url="https://github.com/izyouna/BringNode.update/raw/main/BringNode-1.0.0-beta.18.zip" length="22706165" type="application/octet-stream" sparkle:edSignature="1s1OQRTNYzLbB0S92Qm9SHRYhgyxdLiavZ+a8u1VP0t/xmyRpj5BBkIqVCJY7/HB0mGwrW8C1PEgR+EWY1udAg=="/>
         </item>
     </channel>
 </rss>
