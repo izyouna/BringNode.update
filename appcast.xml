@@ -6,6 +6,45 @@
         <description>Most recent updates for BringNode.</description>
         <language>en</language>
         <item>
+            <title>1.0.0-beta.23.1</title>
+            <pubDate>Sat, 05 Dec 2026 22:30:46 +0700</pubDate>
+            <sparkle:version>23.1</sparkle:version>
+            <sparkle:shortVersionString>1.0.0-beta.23.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<meta charset="utf-8">
+<style>
+  :root { color-scheme: light dark; }
+  body { font: 14px -apple-system, BlinkMacSystemFont, sans-serif; line-height: 1.6; padding: 12px 18px; }
+  h1 { font-size: 22px; line-height: 1.3; }
+  h2 { font-size: 16px; margin-top: 24px; }
+  li { margin-bottom: 8px; }
+</style>
+<h1>BringNode Beta 23.1</h1>
+<h2>New features</h2>
+<ul>
+  <li>สัตว์เลี้ยงขอบจอล่างพร้อมลากอุ้ม: เลือกให้ Island Pet เดินตามขอบล่างของจอได้ใน Settings › Appearance &amp; Pet และคลิกลากอุ้มตัวสัตว์เลี้ยงได้<br>Bottom-of-screen Pet &amp; drag pickup: place Island Pet along the bottom edge in Settings › Appearance &amp; Pet and pick up pets by dragging.</li>
+  <li>โหมดแจ้งเตือน AI Finished แบบไม่รบกวนและมุมจอ: ปรับการแจ้งเตือนเมื่อ AI ทำงานเสร็จให้ไม่แย่งโฟกัส พร้อมโหมดป๊อปอัป Mascot มุมจอและปิดอัตโนมัติ<br>Passive &amp; corner Mascot finished alerts: keep AI finished alerts non-intrusive with corner Mascot popup and auto-dismiss support.</li>
+  <li>จุดแจ้งรายการใหม่และอัปเดตใน Settings: แสดงจุดสีเขียว/ส้มที่แถบข้างและตัวเลือกที่เพิ่งเพิ่มหรือปรับปรุงในรุ่นนี้<br>Settings What's New dots: green and orange indicators highlight newly added and updated controls in Settings.</li>
+</ul>
+<h2>Bug fixes</h2>
+<ul>
+  <li>แก้การส่งคีย์บอร์ดและสิทธิ์แจ้งเตือน: ตรวจสิทธิ์ก่อนส่ง CGEvent ทุกจุด และหยุดการอ่านฐานข้อมูลแจ้งเตือนซ้ำเมื่อไม่ได้รับสิทธิ์ (EPERM)<br>Fixed CGEvent &amp; notification permission handling: guarded CGEvent posting and stopped repeated notification database polling on EPERM.</li>
+  <li>แก้จุดเสี่ยงค้างและแครช: แยก event tap ของ Flow Shortcut ไปเธรดเฉพาะ, เพิ่ม timeout ให้คำสั่ง AppleScript และป้องกัน crash ในเส้นทาง SkyLight<br>Fixed stability &amp; hang issues: isolated Flow Shortcut event tap on its own thread, added AppleScript timeouts, and hardened SkyLight paths.</li>
+  <li>แก้ชื่อเพลงบนเกาะและ Lock Screen Simulator: แสดงแถบชื่อเพลงเมื่อเปลี่ยนเพลงแม้แอปเพลงอยู่หน้าสุด และให้เกาะจำลองบน Lock Screen คงขนาดกะทัดรัดตามการเปลี่ยนจอ<br>Fixed track title reveal &amp; Lock Screen simulator: show song title reveal even when the player app is frontmost, and keep the simulator island compact across display changes.</li>
+  <li>แก้การจัดการข้อผิดพลาดและการเก็บกวาดบริการเบื้องหลัง: บันทึก error ตอนบันทึกไฟล์, ลดการอ่านแบตเตอรี่ซ้ำซ้อน และล้าง socket/queue ให้เรียบร้อย<br>Fixed background service cleanup: logged save errors, deduplicated battery reads, and cleaned up sockets and queues.</li>
+</ul>
+<h2>Refinements</h2>
+<ul>
+  <li>ลดการใช้ CPU, GPU และ RAM อย่างชัดเจน: รวมตัวติดตาม system log เหลือโปรเซสเดียว, ย้ายตัวโหลด/Mascot/Pet ไป GPU layer, ปลดโหลด main thread และจำกัดขนาดแคช<br>Lower CPU, GPU &amp; RAM usage: unified system log monitors into one subprocess, moved activity indicators and Mascot/Pet to GPU layers, offloaded main-thread polling, and bounded caches.</li>
+  <li>ปรับ Drop Shelf เป็น SwiftUI ล้วนและลด dependency ภายนอก พร้อมเก็บกวาดโค้ดเก่าที่ไม่ได้ใช้งาน<br>Replaced external shelf animation libraries with native SwiftUI and cleaned up unused legacy code.</li>
+  <li>กระชับแท็บ Appearance &amp; Pet และปรับโหมดสลับ Media/Mascot บนเกาะให้เรียบร้อยขึ้น<br>Compacted Appearance &amp; Pet tabs and polished compact Mascot/Media presentation on the island.</li>
+</ul>
+<p>ขอบคุณผู้ใช้ทุกคนที่ทดลองใช้ BringNode และส่งความคิดเห็นครับ<br>Thank you for trying BringNode and sharing your feedback.</p>
+]]></description>
+            <enclosure url="https://github.com/izyouna/BringNode.update/raw/main/BringNode-1.0.0-beta.23.1.zip" length="41396914" type="application/octet-stream" sparkle:edSignature="hNYnZAIHJlxPwYGLtoq+qtOYG4Y2d+gr0Sw77AvKiBrnczpdOc8pAIRegZ4o/zQIJH13HAaQSd6OBAhWF09RDw=="/>
+        </item>
+        <item>
             <title>1.0.0-beta.23</title>
             <pubDate>Fri, 04 Dec 2026 20:40:13 +0700</pubDate>
             <sparkle:version>23</sparkle:version>
@@ -154,30 +193,6 @@
 <p>ขอบคุณผู้ใช้ทุกคนที่ทดลองใช้ BringNode และส่งความคิดเห็นครับ<br>Thank you for trying BringNode and sharing your feedback.</p>
 ]]></description>
             <enclosure url="https://github.com/izyouna/BringNode.update/raw/main/BringNode-1.0.0-beta.18.zip" length="22706165" type="application/octet-stream" sparkle:edSignature="1s1OQRTNYzLbB0S92Qm9SHRYhgyxdLiavZ+a8u1VP0t/xmyRpj5BBkIqVCJY7/HB0mGwrW8C1PEgR+EWY1udAg=="/>
-        </item>
-        <item>
-            <title>1.0.0-beta.17</title>
-            <pubDate>Sat, 17 Oct 2026 21:03:28 +0700</pubDate>
-            <sparkle:version>17</sparkle:version>
-            <sparkle:shortVersionString>1.0.0-beta.17</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<meta charset="utf-8">
-<style>
-  :root { color-scheme: light dark; }
-  body { font: 14px -apple-system, BlinkMacSystemFont, sans-serif; line-height: 1.6; padding: 12px 18px; }
-  h1 { font-size: 22px; line-height: 1.3; }
-  h2 { font-size: 16px; margin-top: 24px; }
-  li { margin-bottom: 8px; }
-</style>
-<h1>BringNode Beta 17</h1>
-<ul>
-  <li>ปรับการอ้างอิงไอคอนแอปให้ใช้ชุดเต็มกรอบชื่อใหม่ตรงกัน<br>Updated app icon references to use the same newly named full-frame icon set.</li>
-  <li>ตรวจแพ็กเกจเพื่อป้องกันไฟล์ไอคอนเก่าปะปนในการอัปเดต<br>Added package checks to prevent old icon resources from being included in updates.</li>
-</ul>
-<p>ขอบคุณผู้ใช้ทุกคนที่ทดลองใช้ BringNode และส่งความคิดเห็นครับ<br>Thank you for trying BringNode and sharing your feedback.</p>
-]]></description>
-            <enclosure url="https://github.com/izyouna/Potch.update/raw/main/Potch-1.0.0-beta.17.zip" length="13222751" type="application/octet-stream" sparkle:edSignature="wd6QOVbKGX5K0pl/TgPyzPBEUKddJxGIgPoU7I9UnoFP38w0ROYIDlFLEvJ/AdUHOJa9iuVHzCAaEI/2mQ3yDA=="/>
         </item>
     </channel>
 </rss>
