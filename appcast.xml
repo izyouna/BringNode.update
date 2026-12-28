@@ -6,6 +6,41 @@
         <description>Most recent updates for BringNode.</description>
         <language>en</language>
         <item>
+            <title>1.0.0-beta.24.2</title>
+            <pubDate>Mon, 28 Dec 2026 18:25:41 +0700</pubDate>
+            <sparkle:version>24.2</sparkle:version>
+            <sparkle:shortVersionString>1.0.0-beta.24.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<meta charset="utf-8">
+<style>
+  :root { color-scheme: light dark; }
+  body { font: 14px -apple-system, BlinkMacSystemFont, sans-serif; line-height: 1.6; padding: 12px 18px; }
+  h1 { font-size: 22px; line-height: 1.3; }
+  h2 { font-size: 16px; margin-top: 24px; }
+  li { margin-bottom: 8px; }
+</style>
+<h1>BringNode Beta 24.2</h1>
+<h2>New features</h2>
+<ul>
+  <li>พื้นหลังปกอัลบั้มบนการ์ด Media ในแท็บ Home เลือกโหมด Default หรือ Cover พร้อมปรับ Blur และ Intensity ได้ใน Edit Widgets<br>Album artwork background for the Home Media widget with Default and Cover modes, plus Blur and Intensity controls in Edit Widgets.</li>
+  <li>เพิ่มวิดเจ็ต Integrations ขนาดเล็กแบบ Mascot สำหรับแท็บ Home<br>Added a small Mascot Integrations widget for the Home tab.</li>
+  <li>รองรับ Playing Effects (ปกเพลงเคลื่อนไหว) บน Lock Screen โหมด Standard Poster Focus<br>Supported Playing Effects (animated album covers) in Lock Screen Standard Poster Focus mode.</li>
+</ul>
+<h2>Bug fixes</h2>
+<ul>
+  <li>ตัดช่องว่างด้านล่าง 18pt ที่เกินบนเกาะ Home สำหรับจอไม่มี notch<br>Trimmed the extra 18pt bottom gap on the notchless Home island.</li>
+  <li>ปิดหน้าต่าง Home Customizer อัตโนมัติเมื่อเปิด Settings<br>Automatically closed the Home Customizer when opening Settings.</li>
+</ul>
+<h2>Refinements</h2>
+<ul>
+  <li>ปรับแถบเลื่อนเวลาเพลง (ScrubBar) ให้หนาขึ้นเป็นแคปซูล 7pt<br>Thickened the media ScrubBar track to a 7pt clipped capsule.</li>
+</ul>
+<p>ขอบคุณผู้ใช้ทุกคนที่ทดลองใช้ BringNode และส่งความคิดเห็นครับ<br>Thank you for trying BringNode and sharing your feedback.</p>
+]]></description>
+            <enclosure url="https://github.com/izyouna/BringNode.update/raw/main/BringNode-1.0.0-beta.24.2.zip" length="42075416" type="application/octet-stream" sparkle:edSignature="aUM8tiKLtbE6D6JL03DfowpQEiy+zDhSx5bnX+cIJi1jmAJjYoAA+s/kqcWjphlBKtqULz+zBuoxu+pmHxVVCw=="/>
+        </item>
+        <item>
             <title>1.0.0-beta.24.1</title>
             <pubDate>Sat, 26 Dec 2026 22:43:50 +0700</pubDate>
             <sparkle:version>24.1</sparkle:version>
@@ -79,38 +114,6 @@
 <p>ขอบคุณผู้ใช้ทุกคนที่ทดลองใช้ BringNode และส่งความคิดเห็นครับ<br>Thank you for trying BringNode and sharing your feedback.</p>
 ]]></description>
             <enclosure url="https://github.com/izyouna/BringNode.update/raw/main/BringNode-1.0.0-beta.24.zip" length="41969668" type="application/octet-stream" sparkle:edSignature="/5bQisHgs8SCe+QZy2Q7SLDK8tJ63lAtIjbsze7AuSddspP4BRYdamJRepjXNSwEsOTNvIdh61tTPuVyVDdQDg=="/>
-        </item>
-        <item>
-            <title>1.0.0-beta.23.4</title>
-            <pubDate>Wed, 16 Dec 2026 16:38:23 +0700</pubDate>
-            <sparkle:version>23.4</sparkle:version>
-            <sparkle:shortVersionString>1.0.0-beta.23.4</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<meta charset="utf-8">
-<style>
-  :root { color-scheme: light dark; }
-  body { font: 14px -apple-system, BlinkMacSystemFont, sans-serif; line-height: 1.6; padding: 12px 18px; }
-  h1 { font-size: 22px; line-height: 1.3; }
-  h2 { font-size: 16px; margin-top: 24px; }
-  li { margin-bottom: 8px; }
-</style>
-<h1>BringNode Beta 23.4</h1>
-<h2>New features</h2>
-<ul>
-  <li>การ์ดแจ้งย้ายส่วนขยาย Chrome บนเกาะ: เตือนผู้ใช้รุ่นเก่าให้ติดตั้ง BringNode Connected จาก Chrome Web Store เพื่อรับการอัปเดตอัตโนมัติ และปิดอัตโนมัติเมื่อเชื่อมต่อรุ่น Store แล้ว<br>Chrome Extension migration card on the island: prompts legacy unpacked users to install BringNode Connected from the Chrome Web Store for automatic updates, and auto-dismisses once connected.</li>
-</ul>
-<h2>Bug fixes</h2>
-<ul>
-  <li>แก้สถานะส่วนขยายเบราว์เซอร์ใน Settings › Browser ไม่ให้ขึ้น Outdated หลอกสำหรับผู้ใช้ที่ติดตั้งจาก Chrome Web Store แล้ว<br>Fixed false &quot;Outdated&quot; status in Settings › Browser for users already on the Chrome Web Store extension.</li>
-</ul>
-<h2>Refinements</h2>
-<ul>
-  <li>ปรับข้อความแจ้งเตือนส่วนขยายรุ่นเก่าใน Settings › Browser ให้ชี้ตรงไปยัง Chrome Web Store แทนการสั่ง reload<br>Updated legacy extension notice in Settings › Browser to guide users directly to the Chrome Web Store.</li>
-</ul>
-<p>ขอบคุณผู้ใช้ทุกคนที่ทดลองใช้ BringNode และส่งความคิดเห็นครับ<br>Thank you for trying BringNode and sharing your feedback.</p>
-]]></description>
-            <enclosure url="https://github.com/izyouna/BringNode.update/raw/main/BringNode-1.0.0-beta.23.4.zip" length="41440051" type="application/octet-stream" sparkle:edSignature="adshUBZz7rdzHSBcn4l1QriYrq+agENQCuh283t97d3audHwkB8VEoQCx9xWaTscWKe9MlItINvl3tID943fCQ=="/>
         </item>
         <item>
             <title>1.0.0-beta.22</title>
