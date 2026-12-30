@@ -6,6 +6,39 @@
         <description>Most recent updates for BringNode.</description>
         <language>en</language>
         <item>
+            <title>1.0.0-beta.24.4</title>
+            <pubDate>Thu, 31 Dec 2026 05:10:22 +0700</pubDate>
+            <sparkle:version>24.4</sparkle:version>
+            <sparkle:shortVersionString>1.0.0-beta.24.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<meta charset="utf-8">
+<style>
+  :root { color-scheme: light dark; }
+  body { font: 14px -apple-system, BlinkMacSystemFont, sans-serif; line-height: 1.6; padding: 12px 18px; }
+  h1 { font-size: 22px; line-height: 1.3; }
+  h2 { font-size: 16px; margin-top: 24px; }
+  li { margin-bottom: 8px; }
+</style>
+<h1>BringNode Beta 24.4</h1>
+<h2>New features</h2>
+<ul>
+  <li>เพิ่มการ์ดนับถอยหลังปีใหม่ 2027 บนแถบนำทางของเกาะ รองรับการเลือกเขตเวลาหลายเมืองทั่วโลก<br>Added a New Year 2027 countdown card on the island navigation bar with selectable world time zones.</li>
+  <li>เพิ่มตัวเลือกส่ง Feedback ผ่านทั้ง Apple Mail และ Gmail พร้อมเก็บข้อความไว้หากเปิดแอปอีเมลไม่สำเร็จ<br>Added Apple Mail and Gmail draft options for Feedback, preserving your message if opening the mail app fails.</li>
+</ul>
+<h2>Bug fixes</h2>
+<ul>
+  <li>แก้ไอคอนแอปใน Settings &rsaquo; About และการ์ดอัปเดตให้แสดงตามธีมไอคอนระบบ macOS แบบสดแทนภาพคงที่<br>Fixed the app icon in Settings &rsaquo; About and the update card to follow the live macOS system icon theme instead of a static image.</li>
+</ul>
+<h2>Refinements</h2>
+<ul>
+  <li>เพิ่มความแม่นยำของเวลานับถอยหลังเมื่อเครื่องตื่นจากโหมด Sleep/Wake<br>Improved countdown timer accuracy after waking from Sleep.</li>
+</ul>
+<p>ขอบคุณผู้ใช้ทุกคนที่ทดลองใช้ BringNode และส่งความคิดเห็นครับ<br>Thank you for trying BringNode and sharing your feedback.</p>
+]]></description>
+            <enclosure url="https://github.com/izyouna/BringNode.update/raw/main/BringNode-1.0.0-beta.24.4.zip" length="40719272" type="application/octet-stream" sparkle:edSignature="/brkXcXvPiQMKxWt8Kq8If4DvnN16biPXsrq5vIeyNjv9q36vrlR1sk31rbBVB37zz1h/PgSpUz0/4Xg8doCDQ=="/>
+        </item>
+        <item>
             <title>1.0.0-beta.24.3</title>
             <pubDate>Wed, 30 Dec 2026 21:24:14 +0700</pubDate>
             <sparkle:version>24.3</sparkle:version>
@@ -71,42 +104,6 @@
 <p>ขอบคุณผู้ใช้ทุกคนที่ทดลองใช้ BringNode และส่งความคิดเห็นครับ<br>Thank you for trying BringNode and sharing your feedback.</p>
 ]]></description>
             <enclosure url="https://github.com/izyouna/BringNode.update/raw/main/BringNode-1.0.0-beta.24.2.zip" length="42075416" type="application/octet-stream" sparkle:edSignature="aUM8tiKLtbE6D6JL03DfowpQEiy+zDhSx5bnX+cIJi1jmAJjYoAA+s/kqcWjphlBKtqULz+zBuoxu+pmHxVVCw=="/>
-        </item>
-        <item>
-            <title>1.0.0-beta.24.1</title>
-            <pubDate>Sat, 26 Dec 2026 22:43:50 +0700</pubDate>
-            <sparkle:version>24.1</sparkle:version>
-            <sparkle:shortVersionString>1.0.0-beta.24.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<meta charset="utf-8">
-<style>
-  :root { color-scheme: light dark; }
-  body { font: 14px -apple-system, BlinkMacSystemFont, sans-serif; line-height: 1.6; padding: 12px 18px; }
-  h1 { font-size: 22px; line-height: 1.3; }
-  h2 { font-size: 16px; margin-top: 24px; }
-  li { margin-bottom: 8px; }
-</style>
-<h1>BringNode Beta 24.1</h1>
-<h2>New features</h2>
-<ul>
-  <li>ตรวจจับสาย Discord อิสระผ่าน CoreAudio พร้อมสวิตช์เปิด-ปิดใน Settings › Live Activities<br>Independent Discord Calls live activity detection via CoreAudio with a toggle in Settings › Live Activities.</li>
-  <li>แสดงความคืบหน้าการดาวน์โหลดจากเบราว์เซอร์บนเกาะ และป้องกันไม่ให้ hover เปิดเกาะระหว่างแสดง transient HUD<br>Browser download live activity on the island, with hover-open blocked during transient HUDs.</li>
-  <li>กดสลับสล็อตสายโทร AI Agent และ Media ได้ทันทีผ่านปุ่ม satellite บนเกาะ<br>Cycle between active call, AI agent, and media slots directly via the island satellite.</li>
-  <li>รองรับปุ่ม Accept และ Decline สำหรับ AirDrop บนเกาะ และซ่อนปุ่มอัตโนมัติเมื่อไม่สามารถกดได้<br>Interactive AirDrop Accept/Decline actions on the island, hiding buttons automatically when unavailable.</li>
-</ul>
-<h2>Bug fixes</h2>
-<ul>
-  <li>รีเซ็ตสถานะ AI Agent ที่ค้าง working เกิน 5 นาทีอัตโนมัติ และแก้ผลลัพธ์ PreToolUse สำหรับเครื่องมือ Antigravity ที่ไม่ได้ gate<br>Auto-reset stale AI Agent working sessions after 5 minutes and emit clean empty PreToolUse output for ungated Antigravity tools.</li>
-  <li>อัปเดต badge New/Updated ในหน้า Settings ให้ตรงกับรุ่นปัจจุบัน<br>Aligned Settings What's New badges with the current release.</li>
-</ul>
-<h2>Refinements</h2>
-<ul>
-  <li>ปรับแถบเสียงสายโทรให้ตรงกับ waveform 30 แท่ง และย้ายการตั้งค่าไมโครโฟน AVAudioEngine ออกจาก main thread เพื่อลดการกระตุก<br>Matched the live call voice meter to the 30-bar waveform and moved AVAudioEngine microphone setup off the main thread.</li>
-</ul>
-<p>ขอบคุณผู้ใช้ทุกคนที่ทดลองใช้ BringNode และส่งความคิดเห็นครับ<br>Thank you for trying BringNode and sharing your feedback.</p>
-]]></description>
-            <enclosure url="https://github.com/izyouna/BringNode.update/raw/main/BringNode-1.0.0-beta.24.1.zip" length="42014210" type="application/octet-stream" sparkle:edSignature="LB2rzUte7ul9MnAJG5rUlBWkZ3EwpPo2z29lZ65z9FDNNb/IdaQBJM1CXfE2znHCT99QyZK2WIc1I3rZYgtXAg=="/>
         </item>
         <item>
             <title>1.0.0-beta.22</title>
