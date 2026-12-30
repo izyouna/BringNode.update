@@ -6,6 +6,38 @@
         <description>Most recent updates for BringNode.</description>
         <language>en</language>
         <item>
+            <title>1.0.0-beta.24.3</title>
+            <pubDate>Wed, 30 Dec 2026 21:24:14 +0700</pubDate>
+            <sparkle:version>24.3</sparkle:version>
+            <sparkle:shortVersionString>1.0.0-beta.24.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<meta charset="utf-8">
+<style>
+  :root { color-scheme: light dark; }
+  body { font: 14px -apple-system, BlinkMacSystemFont, sans-serif; line-height: 1.6; padding: 12px 18px; }
+  h1 { font-size: 22px; line-height: 1.3; }
+  h2 { font-size: 16px; margin-top: 24px; }
+  li { margin-bottom: 8px; }
+</style>
+<h1>BringNode Beta 24.3</h1>
+<h2>New features</h2>
+<ul>
+  <li>อัปเกรดไอคอนแอปเป็น Apple Icon Composer (.icon) รองรับ macOS Liquid Glass ครบทุกธีม (Default, Dark แคปซูลขาวมุกตัดพื้นดำ, Clear และ Tinted) พร้อม fallback .icns สำหรับ macOS 15<br>Upgraded the app icon to a multi-layer Apple Icon Composer (.icon) bundle supporting macOS Liquid Glass themes (Default, inverted pearl-white Dark, Clear, and Tinted) with macOS 15 .icns fallback.</li>
+</ul>
+<h2>Bug fixes</h2>
+<ul>
+  <li>เลิกทับไอคอนแอปแบบคงที่บน macOS 26+ เพื่อให้ไอคอนเปลี่ยนตามธีมระบบใน Dock, Finder และ Settings &rsaquo; About ได้จริง<br>Stopped overwriting NSApp.applicationIconImage with a static .icns on macOS 26+ so dynamic system icon themes render in Dock, Finder, and Settings &rsaquo; About.</li>
+</ul>
+<h2>Refinements</h2>
+<ul>
+  <li>อัปเดตโลโก้ในแอป (AppLogo) และไอคอนส่วนขยาย Chrome (BringNode Connected) ให้ส่งออกจาก .icon แหล่งเดียวกัน พร้อมคงขนาด รูปทรง และตำแหน่งแคปซูลตรงต้นฉบับ 1:1<br>Unified in-app AppLogo and Chrome extension (BringNode Connected) icons from the single .icon source while keeping exact 1:1 capsule proportions.</li>
+</ul>
+<p>ขอบคุณผู้ใช้ทุกคนที่ทดลองใช้ BringNode และส่งความคิดเห็นครับ<br>Thank you for trying BringNode and sharing your feedback.</p>
+]]></description>
+            <enclosure url="https://github.com/izyouna/BringNode.update/raw/main/BringNode-1.0.0-beta.24.3.zip" length="40428293" type="application/octet-stream" sparkle:edSignature="zv3rL6+5jacc547CEsioLAGctj4blJZuR2QiGnBtF8orsWiUejODLFw7YqigQcxU1JE68tUbmNt7Tbhj4gYBCQ=="/>
+        </item>
+        <item>
             <title>1.0.0-beta.24.2</title>
             <pubDate>Mon, 28 Dec 2026 18:25:41 +0700</pubDate>
             <sparkle:version>24.2</sparkle:version>
@@ -75,45 +107,6 @@
 <p>ขอบคุณผู้ใช้ทุกคนที่ทดลองใช้ BringNode และส่งความคิดเห็นครับ<br>Thank you for trying BringNode and sharing your feedback.</p>
 ]]></description>
             <enclosure url="https://github.com/izyouna/BringNode.update/raw/main/BringNode-1.0.0-beta.24.1.zip" length="42014210" type="application/octet-stream" sparkle:edSignature="LB2rzUte7ul9MnAJG5rUlBWkZ3EwpPo2z29lZ65z9FDNNb/IdaQBJM1CXfE2znHCT99QyZK2WIc1I3rZYgtXAg=="/>
-        </item>
-        <item>
-            <title>1.0.0-beta.24</title>
-            <pubDate>Fri, 25 Dec 2026 02:55:00 +0700</pubDate>
-            <sparkle:version>24</sparkle:version>
-            <sparkle:shortVersionString>1.0.0-beta.24</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<meta charset="utf-8">
-<style>
-  :root { color-scheme: light dark; }
-  body { font: 14px -apple-system, BlinkMacSystemFont, sans-serif; line-height: 1.6; padding: 12px 18px; }
-  h1 { font-size: 22px; line-height: 1.3; }
-  h2 { font-size: 16px; margin-top: 24px; }
-  li { margin-bottom: 8px; }
-</style>
-<h1>BringNode Beta 24</h1>
-<h2>New features</h2>
-<ul>
-  <li>จัดวางหน้า Home แบบ 2D Grid พร้อมโฟลเดอร์สไตล์ Launchpad และแถบปรับแต่งด้านล่างสำหรับจัดกลุ่มแอปและวิดเจ็ตได้อิสระ<br>2D Grid Home layout with Launchpad-style folders and a bottom customizer sheet to arrange apps and widgets freely.</li>
-  <li>หน้าจอล็อก Poster Screen โฉมใหม่: รวมเนื้อเพลงและโหมดปกเต็มจอเป็นหน้าเดียว รองรับปกคมชัด 2000px วิดีโอปกแบบวนซ้ำ คิว Playing Next แบบ Blurred Poster และคงแถบเกาะขนาดกะทัดรัดบนหน้าจอล็อก<br>Unified Lock Screen Poster Screen: combines lyrics and full-screen poster mode with sharp 2000px artwork, animated cover loops, a Blurred Poster Playing Next queue, and a locked compact island.</li>
-  <li>โหมดคริสต์มาสตามฤดูกาล: หิมะตกแบบ GPU บนเดสก์ท็อปและหน้าจอล็อกพร้อมกองหิมะที่ปัดได้ สติกเกอร์ธีมคริสต์มาส และแสง festive glow<br>Seasonal Christmas Mode: GPU snowfall on desktop and lock screen with brushable snowbanks, Christmas theme stickers, and festive glow.</li>
-  <li>หน้า Apps โฉมใหม่พร้อมแถวปักหมุด โฟลเดอร์ More และโหมดแก้ไข รวมถึงแท็บ Call ที่สลับตำแหน่งกับ Media ได้ทันที<br>Redesigned Apps launcher with a Pinned row, More folder, Edit mode, and an in-place Call tab.</li>
-  <li>หน้าตั้งค่า Mascot แบบแกลเลอรีสไลด์เรียบง่าย<br>Redesigned Mascot settings tab with a minimal carousel picker.</li>
-</ul>
-<h2>Bug fixes</h2>
-<ul>
-  <li>แก้ปัญหาปกเพลงเบลอหรือไม่ตรงเพลงบน YouTube และ Apple Music พร้อมจำกัดเวลาและตรวจสิทธิ์ก่อนเรียก AppleScript<br>Fixed blurry or mismatched covers and lyrics on YouTube and Apple Music, with permission checks and a 2-second timeout for AppleScript fallback.</li>
-  <li>แก้ปัญหาความเสถียรหลายจุด: ปิดการดักเสียงและบันทึก Obsidian อย่างปลอดภัยตอนออกแอป เชื่อมต่อ media stream อัตโนมัติ คืนประวัติแชท AI และเพิ่มการตรวจสอบความปลอดภัยของข้อมูลและพาธไฟล์<br>Improved reliability and security: clean audio tap shutdown, Obsidian flush on quit, automatic media stream recovery, restored AI chat history, and stricter input/path validation.</li>
-  <li>แก้การหดตัวของเกาะก่อนแถบชื่อเพลงนิ่ง ขอบคลิปในโหมดแก้ไขวิดเจ็ต และอาการหน้า Poster Focus ค้างข้ามเพลง<br>Fixed premature panel shrink during compact track reveals, Edit Gallery border clipping, and Poster Focus state across track changes.</li>
-</ul>
-<h2>Refinements</h2>
-<ul>
-  <li>ปรับปรุงประสิทธิภาพและประหยัดแบตเตอรี่: ลดการใช้ CPU, wakeups และ RAM ขณะว่าง พักการทำงานอัตโนมัติเมื่อจอหลับ และย้ายงานระบบออกจาก main thread<br>Performance and battery pass: lower idle CPU, wakeups, and backing-store RAM, automatic sleep pausing, and offloaded system work.</li>
-  <li>จัดระเบียบหน้าตั้งค่าใหม่: รวม Appearance &amp; Pet, ปรับแต่ง Lock Screen Simulator, รวมสวิตช์สั่นแทร็กแพด และเพิ่มฟอนต์เนื้อเพลงสไตล์ Apple<br>Streamlined Settings: unified Appearance &amp; Pet, live Lock Screen Simulator, consolidated trackpad vibration toggle, and Apple-style lyrics typography.</li>
-</ul>
-<p>ขอบคุณผู้ใช้ทุกคนที่ทดลองใช้ BringNode และส่งความคิดเห็นครับ<br>Thank you for trying BringNode and sharing your feedback.</p>
-]]></description>
-            <enclosure url="https://github.com/izyouna/BringNode.update/raw/main/BringNode-1.0.0-beta.24.zip" length="41969668" type="application/octet-stream" sparkle:edSignature="/5bQisHgs8SCe+QZy2Q7SLDK8tJ63lAtIjbsze7AuSddspP4BRYdamJRepjXNSwEsOTNvIdh61tTPuVyVDdQDg=="/>
         </item>
         <item>
             <title>1.0.0-beta.22</title>
