@@ -6,6 +6,39 @@
         <description>Most recent updates for BringNode.</description>
         <language>en</language>
         <item>
+            <title>1.0.0-beta.24.5</title>
+            <pubDate>Fri, 01 Jan 2027 20:01:08 +0700</pubDate>
+            <sparkle:version>24.5</sparkle:version>
+            <sparkle:shortVersionString>1.0.0-beta.24.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<meta charset="utf-8">
+<style>
+  :root { color-scheme: light dark; }
+  body { font: 14px -apple-system, BlinkMacSystemFont, sans-serif; line-height: 1.6; padding: 12px 18px; }
+  h1 { font-size: 22px; line-height: 1.3; }
+  h2 { font-size: 16px; margin-top: 24px; }
+  li { margin-bottom: 8px; }
+</style>
+<h1>BringNode Beta 24.5</h1>
+<h2>New features</h2>
+<ul>
+  <li>จัดหมวดหมู่หน้า Settings › Activity เป็นแท็บ Live Activities, Device Connect และ File Shelf พร้อมแบ่งกลุ่ม Calls &amp; Meetings และ System &amp; Tools ให้ค้นหาและตั้งค่าได้สะดวกขึ้น<br>Organized Settings › Activity into Live Activities, Device Connect, and File Shelf tabs with Calls &amp; Meetings and System &amp; Tools groups.</li>
+</ul>
+<h2>Bug fixes</h2>
+<ul>
+  <li>แก้การลากสลับและปรับขนาดวิดเจ็ตในโหมดแก้ไขหน้า Home ให้จัดเรียงเข้าแถวอย่างเป็นระเบียบ อัดช่องว่างอัตโนมัติ และไม่ตกไปซ้อนด้านล่างโดยไม่ตั้งใจ<br>Fixed dragging and resizing widgets in Home Edit mode to align neatly in rows, pack gaps automatically, and avoid accidental lower-row stacking.</li>
+  <li>คืนรูปแบบแคปซูลดาวน์โหลดด้านซ้ายของเกาะขณะดาวน์โหลดไฟล์ให้ตรงกับตัวอย่างในหน้าตั้งค่า<br>Restored the left satellite download pill on the island during active downloads to match the Settings preview.</li>
+</ul>
+<h2>Refinements</h2>
+<ul>
+  <li>ปรับภาพพื้นหลังตัวอย่างในหน้า Settings และตัวอย่าง Lock Screen Key ให้เป็นโทนเดียวกัน รองรับทั้ง Light Mode และ Dark Mode อย่างชัดเจน<br>Unified the Settings preview wallpaper and Lock Screen Key style previews with an adaptive Light and Dark Mode backdrop.</li>
+</ul>
+<p>ขอบคุณผู้ใช้ทุกคนที่ทดลองใช้ BringNode และส่งความคิดเห็นครับ<br>Thank you for trying BringNode and sharing your feedback.</p>
+]]></description>
+            <enclosure url="https://github.com/izyouna/BringNode.update/raw/main/BringNode-1.0.0-beta.24.5.zip" length="40741103" type="application/octet-stream" sparkle:edSignature="mTJ9Xa+HElNKuQ7Q3gBs1py/CLEdj8c+27teTEBuBbTF2pU0v0DFRnXzzQSW9152EQXdRRIu3nmBY+mPcRO1Cw=="/>
+        </item>
+        <item>
             <title>1.0.0-beta.24.4</title>
             <pubDate>Thu, 31 Dec 2026 05:10:22 +0700</pubDate>
             <sparkle:version>24.4</sparkle:version>
@@ -69,41 +102,6 @@
 <p>ขอบคุณผู้ใช้ทุกคนที่ทดลองใช้ BringNode และส่งความคิดเห็นครับ<br>Thank you for trying BringNode and sharing your feedback.</p>
 ]]></description>
             <enclosure url="https://github.com/izyouna/BringNode.update/raw/main/BringNode-1.0.0-beta.24.3.zip" length="40428293" type="application/octet-stream" sparkle:edSignature="zv3rL6+5jacc547CEsioLAGctj4blJZuR2QiGnBtF8orsWiUejODLFw7YqigQcxU1JE68tUbmNt7Tbhj4gYBCQ=="/>
-        </item>
-        <item>
-            <title>1.0.0-beta.24.2</title>
-            <pubDate>Mon, 28 Dec 2026 18:25:41 +0700</pubDate>
-            <sparkle:version>24.2</sparkle:version>
-            <sparkle:shortVersionString>1.0.0-beta.24.2</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<meta charset="utf-8">
-<style>
-  :root { color-scheme: light dark; }
-  body { font: 14px -apple-system, BlinkMacSystemFont, sans-serif; line-height: 1.6; padding: 12px 18px; }
-  h1 { font-size: 22px; line-height: 1.3; }
-  h2 { font-size: 16px; margin-top: 24px; }
-  li { margin-bottom: 8px; }
-</style>
-<h1>BringNode Beta 24.2</h1>
-<h2>New features</h2>
-<ul>
-  <li>พื้นหลังปกอัลบั้มบนการ์ด Media ในแท็บ Home เลือกโหมด Default หรือ Cover พร้อมปรับ Blur และ Intensity ได้ใน Edit Widgets<br>Album artwork background for the Home Media widget with Default and Cover modes, plus Blur and Intensity controls in Edit Widgets.</li>
-  <li>เพิ่มวิดเจ็ต Integrations ขนาดเล็กแบบ Mascot สำหรับแท็บ Home<br>Added a small Mascot Integrations widget for the Home tab.</li>
-  <li>รองรับ Playing Effects (ปกเพลงเคลื่อนไหว) บน Lock Screen โหมด Standard Poster Focus<br>Supported Playing Effects (animated album covers) in Lock Screen Standard Poster Focus mode.</li>
-</ul>
-<h2>Bug fixes</h2>
-<ul>
-  <li>ตัดช่องว่างด้านล่าง 18pt ที่เกินบนเกาะ Home สำหรับจอไม่มี notch<br>Trimmed the extra 18pt bottom gap on the notchless Home island.</li>
-  <li>ปิดหน้าต่าง Home Customizer อัตโนมัติเมื่อเปิด Settings<br>Automatically closed the Home Customizer when opening Settings.</li>
-</ul>
-<h2>Refinements</h2>
-<ul>
-  <li>ปรับแถบเลื่อนเวลาเพลง (ScrubBar) ให้หนาขึ้นเป็นแคปซูล 7pt<br>Thickened the media ScrubBar track to a 7pt clipped capsule.</li>
-</ul>
-<p>ขอบคุณผู้ใช้ทุกคนที่ทดลองใช้ BringNode และส่งความคิดเห็นครับ<br>Thank you for trying BringNode and sharing your feedback.</p>
-]]></description>
-            <enclosure url="https://github.com/izyouna/BringNode.update/raw/main/BringNode-1.0.0-beta.24.2.zip" length="42075416" type="application/octet-stream" sparkle:edSignature="aUM8tiKLtbE6D6JL03DfowpQEiy+zDhSx5bnX+cIJi1jmAJjYoAA+s/kqcWjphlBKtqULz+zBuoxu+pmHxVVCw=="/>
         </item>
         <item>
             <title>1.0.0-beta.22</title>
