@@ -6,6 +6,45 @@
         <description>Most recent updates for BringNode.</description>
         <language>en</language>
         <item>
+            <title>1.0.0-beta.24.6</title>
+            <pubDate>Sat, 02 Jan 2027 12:15:15 +0700</pubDate>
+            <sparkle:version>24.6</sparkle:version>
+            <sparkle:shortVersionString>1.0.0-beta.24.6</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<meta charset="utf-8">
+<style>
+  :root { color-scheme: light dark; }
+  body { font: 14px -apple-system, BlinkMacSystemFont, sans-serif; line-height: 1.6; padding: 12px 18px; }
+  h1 { font-size: 22px; line-height: 1.3; }
+  h2 { font-size: 16px; margin-top: 24px; }
+  li { margin-bottom: 8px; }
+</style>
+<h1>BringNode Beta 24.6</h1>
+<h2>New features</h2>
+<ul>
+  <li>เพิ่ม 5 วิดเจ็ตหน้า Home ใหม่: Month Dots, Clock 4 สไตล์พร้อมกระจกโดมหักเหแสง, Photo, Quote และ Pet ความละเอียดสูง<br>Added 5 new aesthetic Home widgets: Month Dots, 4 dome-refracted Clock styles, Photo, Quote, and a high-resolution Pet tile.</li>
+  <li>เพิ่มชุดสไตล์หลายแบบพร้อมล็อกขนาดสำหรับวิดเจ็ต Weather (พร้อมดวงอาทิตย์/ดวงจันทร์โคจรตามเวลาจริง), Calendar และ Pomodoro รวมถึงกรอบกระจก Classic/Modern บนหน้า Home<br>Added multi-style presets with size locks for Weather (with a time-driven sun/moon horizon arc), Calendar, and Pomodoro widgets, plus Classic/Modern specular glass rims on Home.</li>
+  <li>รองรับปุ่มเปิด-ปิดกล้องและสถานะแชร์หน้าจอสำหรับ Web Meeting ผ่านส่วนขยาย BringNode Connected บน Chrome Web Store<br>Added web meeting camera and screen-share state controls via the BringNode Connected Chrome extension update.</li>
+</ul>
+<h2>Bug fixes</h2>
+<ul>
+  <li>แก้ปัญหา crash จากการอ่าน Calendar (EventKit), ระบบเสียงไมโครโฟน/Ambient, ตัววัด CPU เมื่อเปิดเครื่องต่อเนื่องหลายวัน และกรอบ Lock Screen<br>Fixed crashes across Calendar (EventKit) loading, microphone/ambient audio setup, long-uptime CPU counters, and Lock Screen overlays.</li>
+  <li>ปรับการเก็บข้อมูล Drop Shelf, Home Grid, Obsidian, Mail/Flow และ Portfolio ให้สำรองข้อมูลอัตโนมัติและไม่เขียนทับข้อมูลเดิมเมื่อไฟล์เสียหายหรือแก้ไขจากภายนอก<br>Hardened Drop Shelf, Home Grid, Obsidian, Mail/Flow, and Portfolio storage with atomic writes, conflict checks, and corrupt-data backups.</li>
+  <li>แก้ปัญหาความเป็นส่วนตัวและความปลอดภัยหลายจุด: เคารพสวิตช์ Use Claude ใน Voice, แยกไฟล์แนบ PDF ต่อผู้รับใน Mail merge, ป้องกัน Keychain ล็อกเป็นค่าว่างหลังจอล็อก และเปิด Secure Coding สำหรับประวัติการแจ้งเตือน<br>Hardened privacy and security: respected the Voice "Use Claude" toggle, isolated per-recipient PDFs in mail merge, prevented Keychain cache lockouts after screen lock, and enabled Secure Coding for notification history.</li>
+  <li>แก้ปัญหาค้างและหลุดในการพิมพ์เสียง Chat, การส่ง prompt ยาวใน CLI relay, Git worktree ชนกัน, การเชื่อมต่อ Unix socket และดาวน์โหลดไฟล์ที่ไม่ทราบขนาดจากเบราว์เซอร์<br>Fixed hangs and drops in Chat dictation, large CLI relay prompts, Git worktree naming collisions, IPC socket reconnects, and unknown-size browser downloads.</li>
+  <li>แก้พยากรณ์อากาศรายชั่วโมงของ WeatherKit ให้เริ่มจากเวลาปัจจุบัน, อัปเดตยอด Stripe หลัง payout/refund, แก้ควบคุม Safari และอ่านสถานะ Focus จากไฟล์ได้ถูกต้อง<br>Fixed WeatherKit hourly forecasts to start from "Now", Stripe balance updates on payouts/refunds, Safari playback control, and Focus file fallback parsing.</li>
+</ul>
+<h2>Refinements</h2>
+<ul>
+  <li>ลดการใช้พลังงานและ CPU พื้นหลังด้วยการหยุดโพล Cloud integration ที่ไม่ได้เปิด, แยกสถานะ integration, ลดความถี่การอัปเดต Live Activity/Voice Memos และแคชภาษาในแอป<br>Reduced background CPU and UI redraws by gating inactive Cloud pollers, isolating integration state, throttling Live Activity/Voice Memos updates, and caching localization bundles.</li>
+  <li>ย้ายการตรวจจับสถานะ Claude Desktop และการดึงเนื้อเพลง Apple Music ออกจาก main thread เพื่อให้อินเทอร์เฟซลื่นขึ้น<br>Moved Claude Desktop polling and Apple Music lyrics lookup off the main thread for smoother island responsiveness.</li>
+</ul>
+<p>ขอบคุณผู้ใช้ทุกคนที่ทดลองใช้ BringNode และส่งความคิดเห็นครับ<br>Thank you for trying BringNode and sharing your feedback.</p>
+]]></description>
+            <enclosure url="https://github.com/izyouna/BringNode.update/raw/main/BringNode-1.0.0-beta.24.6.zip" length="40962886" type="application/octet-stream" sparkle:edSignature="CY+hwikJQdQwHGLyoPFErkcyPo78JZEc39jUx+c/wofm+FSnyAE0gVGsUkMd4E1QaN/07OUTNuMx4u46qXa1CQ=="/>
+        </item>
+        <item>
             <title>1.0.0-beta.24.5</title>
             <pubDate>Fri, 01 Jan 2027 20:01:08 +0700</pubDate>
             <sparkle:version>24.5</sparkle:version>
@@ -70,38 +109,6 @@
 <p>ขอบคุณผู้ใช้ทุกคนที่ทดลองใช้ BringNode และส่งความคิดเห็นครับ<br>Thank you for trying BringNode and sharing your feedback.</p>
 ]]></description>
             <enclosure url="https://github.com/izyouna/BringNode.update/raw/main/BringNode-1.0.0-beta.24.4.zip" length="40719272" type="application/octet-stream" sparkle:edSignature="/brkXcXvPiQMKxWt8Kq8If4DvnN16biPXsrq5vIeyNjv9q36vrlR1sk31rbBVB37zz1h/PgSpUz0/4Xg8doCDQ=="/>
-        </item>
-        <item>
-            <title>1.0.0-beta.24.3</title>
-            <pubDate>Wed, 30 Dec 2026 21:24:14 +0700</pubDate>
-            <sparkle:version>24.3</sparkle:version>
-            <sparkle:shortVersionString>1.0.0-beta.24.3</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<meta charset="utf-8">
-<style>
-  :root { color-scheme: light dark; }
-  body { font: 14px -apple-system, BlinkMacSystemFont, sans-serif; line-height: 1.6; padding: 12px 18px; }
-  h1 { font-size: 22px; line-height: 1.3; }
-  h2 { font-size: 16px; margin-top: 24px; }
-  li { margin-bottom: 8px; }
-</style>
-<h1>BringNode Beta 24.3</h1>
-<h2>New features</h2>
-<ul>
-  <li>อัปเกรดไอคอนแอปเป็น Apple Icon Composer (.icon) รองรับ macOS Liquid Glass ครบทุกธีม (Default, Dark แคปซูลขาวมุกตัดพื้นดำ, Clear และ Tinted) พร้อม fallback .icns สำหรับ macOS 15<br>Upgraded the app icon to a multi-layer Apple Icon Composer (.icon) bundle supporting macOS Liquid Glass themes (Default, inverted pearl-white Dark, Clear, and Tinted) with macOS 15 .icns fallback.</li>
-</ul>
-<h2>Bug fixes</h2>
-<ul>
-  <li>เลิกทับไอคอนแอปแบบคงที่บน macOS 26+ เพื่อให้ไอคอนเปลี่ยนตามธีมระบบใน Dock, Finder และ Settings &rsaquo; About ได้จริง<br>Stopped overwriting NSApp.applicationIconImage with a static .icns on macOS 26+ so dynamic system icon themes render in Dock, Finder, and Settings &rsaquo; About.</li>
-</ul>
-<h2>Refinements</h2>
-<ul>
-  <li>อัปเดตโลโก้ในแอป (AppLogo) และไอคอนส่วนขยาย Chrome (BringNode Connected) ให้ส่งออกจาก .icon แหล่งเดียวกัน พร้อมคงขนาด รูปทรง และตำแหน่งแคปซูลตรงต้นฉบับ 1:1<br>Unified in-app AppLogo and Chrome extension (BringNode Connected) icons from the single .icon source while keeping exact 1:1 capsule proportions.</li>
-</ul>
-<p>ขอบคุณผู้ใช้ทุกคนที่ทดลองใช้ BringNode และส่งความคิดเห็นครับ<br>Thank you for trying BringNode and sharing your feedback.</p>
-]]></description>
-            <enclosure url="https://github.com/izyouna/BringNode.update/raw/main/BringNode-1.0.0-beta.24.3.zip" length="40428293" type="application/octet-stream" sparkle:edSignature="zv3rL6+5jacc547CEsioLAGctj4blJZuR2QiGnBtF8orsWiUejODLFw7YqigQcxU1JE68tUbmNt7Tbhj4gYBCQ=="/>
         </item>
         <item>
             <title>1.0.0-beta.22</title>
